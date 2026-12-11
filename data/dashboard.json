@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-10T13:10:56.809Z",
+  "generated": "2026-12-11T13:49:51.596Z",
   "currentMonth": {
     "year": 2026,
     "month": 12,
@@ -13,25 +13,25 @@
     "label": "11月"
   },
   "yesterday": {
-    "date": "2026-12-09",
-    "day": 9,
-    "dow": 3,
-    "dowName": "水",
-    "calls": 21,
-    "answered": 18,
-    "rate": 85.7,
+    "date": "2026-12-10",
+    "day": 10,
+    "dow": 4,
+    "dowName": "木",
+    "calls": 17,
+    "answered": 15,
+    "rate": 88.2,
     "rateClass": "good",
     "abandoned": 2,
-    "abandonRate": 9.5,
+    "abandonRate": 11.8,
     "overflow": 0,
-    "transferCount": 1
+    "transferCount": 2
   },
   "bbSummary": {
     "current": {
-      "total": 178,
-      "dailyAvg": 22.3,
-      "rate": 72.5,
-      "activeDays": 8
+      "total": 195,
+      "dailyAvg": 21.7,
+      "rate": 73.8,
+      "activeDays": 9
     },
     "prev": {
       "total": 389,
@@ -42,9 +42,9 @@
   },
   "transferSummary": {
     "current": {
-      "total": 13,
-      "dailyAvg": 2.2,
-      "rate": 100
+      "total": 15,
+      "dailyAvg": 2.1,
+      "rate": 93.3
     },
     "prev": {
       "total": 30,
@@ -353,14 +353,14 @@
         "day": 10,
         "dow": 4,
         "dowName": "木",
-        "calls": 0,
-        "answered": 0,
-        "rate": 0,
-        "rateClass": "",
-        "abandoned": 0,
-        "abandonRate": 0,
+        "calls": 17,
+        "answered": 15,
+        "rate": 88.2,
+        "rateClass": "good",
+        "abandoned": 2,
+        "abandonRate": 11.8,
         "overflow": 0,
-        "transferCount": 0
+        "transferCount": 2
       },
       {
         "date": "2026-12-09",
@@ -917,58 +917,58 @@
       {
         "groupId": "8002",
         "name": "tablet",
-        "calls": 39,
-        "answered": 38,
-        "rate": 97.4,
+        "calls": 46,
+        "answered": 45,
+        "rate": 97.8,
         "rateClass": "good",
         "abandoned": 1,
-        "abandonRate": 2.6,
+        "abandonRate": 2.2,
         "overflow": 0,
-        "avgTalkTime": "00:03:20",
+        "avgTalkTime": "00:03:43",
         "avgWaitTime": "00:00:18",
-        "dailyAvg": 4.9
+        "dailyAvg": 5.1
       },
       {
         "groupId": "8003",
         "name": "comic",
-        "calls": 56,
-        "answered": 51,
-        "rate": 91.1,
+        "calls": 60,
+        "answered": 55,
+        "rate": 91.7,
         "rateClass": "good",
         "abandoned": 5,
-        "abandonRate": 8.9,
+        "abandonRate": 8.3,
         "overflow": 0,
         "avgTalkTime": "00:02:44",
-        "avgWaitTime": "00:00:16",
-        "dailyAvg": 7
+        "avgWaitTime": "00:00:15",
+        "dailyAvg": 6.7
       },
       {
         "groupId": "8004",
         "name": "other",
-        "calls": 64,
-        "answered": 30,
-        "rate": 46.9,
+        "calls": 69,
+        "answered": 33,
+        "rate": 47.8,
         "rateClass": "bad",
-        "abandoned": 34,
-        "abandonRate": 53.1,
+        "abandoned": 36,
+        "abandonRate": 52.2,
         "overflow": 0,
-        "avgTalkTime": "00:03:33",
-        "avgWaitTime": "00:00:44",
-        "dailyAvg": 8
+        "avgTalkTime": "00:03:34",
+        "avgWaitTime": "00:00:41",
+        "dailyAvg": 7.7
       },
       {
         "groupId": "8005",
         "name": "nagasakist",
-        "calls": 17,
-        "answered": 10,
-        "rate": 58.8,
+        "calls": 18,
+        "answered": 11,
+        "rate": 61.1,
         "rateClass": "bad",
         "abandoned": 5,
-        "abandonRate": 29.4,
+        "abandonRate": 27.8,
         "overflow": 0,
-        "avgTalkTime": "00:01:07",
+        "avgTalkTime": "00:01:03",
         "avgWaitTime": "00:00:09",
-        "dailyAvg": 2.1
+        "dailyAvg": 2
       },
       {
         "groupId": "8006",
@@ -982,7 +982,7 @@
         "overflow": 0,
         "avgTalkTime": "00:00:00",
         "avgWaitTime": "00:00:00",
-        "dailyAvg": 0.3
+        "dailyAvg": 0.2
       }
     ],
     "prev": [
@@ -1060,9 +1060,9 @@
   },
   "acdTransfer": {
     "current": {
-      "total": 13,
-      "dailyAvg": 2.2,
-      "rate": 100
+      "total": 15,
+      "dailyAvg": 2.1,
+      "rate": 93.3
     },
     "prev": {
       "total": 30,
@@ -1088,7 +1088,7 @@
       "月": 20,
       "火": 22,
       "水": 23,
-      "木": 33,
+      "木": 25,
       "金": 31,
       "土": 4
     },
@@ -1107,71 +1107,71 @@
       {
         "loginId": "tablet1",
         "name": "tablet1",
-        "talkCount": 26,
-        "acceptCount": 34,
-        "talkTimeTotal": "01:25:07",
-        "avgTalkTime": "3:16",
-        "afterWorkTotal": "05:01:10",
-        "avgAfterWork": "8:51",
+        "talkCount": 32,
+        "acceptCount": 41,
+        "talkTimeTotal": "02:04:16",
+        "avgTalkTime": "3:53",
+        "afterWorkTotal": "07:11:21",
+        "avgAfterWork": "10:31",
         "utilization": 0,
-        "dailyAvg": 3.3
+        "dailyAvg": 3.6
       },
       {
         "loginId": "tablet2",
         "name": "tablet2",
-        "talkCount": 19,
-        "acceptCount": 38,
-        "talkTimeTotal": "00:52:05",
-        "avgTalkTime": "2:44",
-        "afterWorkTotal": "07:16:07",
-        "avgAfterWork": "11:29",
+        "talkCount": 21,
+        "acceptCount": 42,
+        "talkTimeTotal": "00:54:25",
+        "avgTalkTime": "2:35",
+        "afterWorkTotal": "08:05:09",
+        "avgAfterWork": "11:33",
         "utilization": 0,
-        "dailyAvg": 2.4
+        "dailyAvg": 2.3
       },
       {
         "loginId": "comic2",
         "name": "comic2",
-        "talkCount": 60,
-        "acceptCount": 102,
-        "talkTimeTotal": "02:41:59",
+        "talkCount": 64,
+        "acceptCount": 112,
+        "talkTimeTotal": "02:53:13",
         "avgTalkTime": "2:42",
-        "afterWorkTotal": "07:17:55",
-        "avgAfterWork": "4:18",
+        "afterWorkTotal": "07:46:15",
+        "avgAfterWork": "4:10",
         "utilization": 0,
-        "dailyAvg": 7.5
+        "dailyAvg": 7.1
       },
       {
         "loginId": "other",
         "name": "other",
-        "talkCount": 31,
-        "acceptCount": 52,
-        "talkTimeTotal": "01:48:53",
-        "avgTalkTime": "3:31",
-        "afterWorkTotal": "23:07:31",
-        "avgAfterWork": "26:41",
+        "talkCount": 34,
+        "acceptCount": 60,
+        "talkTimeTotal": "01:59:56",
+        "avgTalkTime": "3:32",
+        "afterWorkTotal": "25:44:31",
+        "avgAfterWork": "25:45",
         "utilization": 0,
-        "dailyAvg": 3.9
+        "dailyAvg": 3.8
       },
       {
         "loginId": "nagasakist",
         "name": "nagasakist",
-        "talkCount": 28,
-        "acceptCount": 52,
-        "talkTimeTotal": "01:15:28",
-        "avgTalkTime": "2:42",
-        "afterWorkTotal": "03:52:40",
-        "avgAfterWork": "4:28",
+        "talkCount": 29,
+        "acceptCount": 56,
+        "talkTimeTotal": "01:17:15",
+        "avgTalkTime": "2:40",
+        "afterWorkTotal": "04:06:55",
+        "avgAfterWork": "4:25",
         "utilization": 0,
-        "dailyAvg": 3.5
+        "dailyAvg": 3.2
       },
       {
         "loginId": "nagasakist2",
         "name": "nagasakist2",
-        "talkCount": 7,
-        "acceptCount": 18,
-        "talkTimeTotal": "00:01:42",
-        "avgTalkTime": "0:15",
-        "afterWorkTotal": "00:00:51",
+        "talkCount": 8,
+        "acceptCount": 20,
+        "talkTimeTotal": "00:02:07",
+        "avgTalkTime": "0:16",
+        "afterWorkTotal": "00:00:53",
         "avgAfterWork": "0:03",
         "utilization": 0,
         "dailyAvg": 0.9
