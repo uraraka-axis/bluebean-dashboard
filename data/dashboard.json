@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-13T11:51:04.252Z",
+  "generated": "2026-12-14T12:37:20.725Z",
   "currentMonth": {
     "year": 2026,
     "month": 12,
@@ -13,10 +13,10 @@
     "label": "11月"
   },
   "yesterday": {
-    "date": "2026-12-12",
-    "day": 12,
-    "dow": 6,
-    "dowName": "土",
+    "date": "2026-12-13",
+    "day": 13,
+    "dow": 0,
+    "dowName": "日",
     "calls": 0,
     "answered": 0,
     "rate": 0,
