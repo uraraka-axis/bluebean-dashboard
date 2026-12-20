@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-19T03:58:59.578Z",
+  "generated": "2026-12-20T03:47:20.591Z",
   "currentMonth": {
     "year": 2026,
     "month": 12,
@@ -13,16 +13,16 @@
     "label": "11月"
   },
   "yesterday": {
-    "date": "2026-12-18",
-    "day": 18,
-    "dow": 5,
-    "dowName": "金",
-    "calls": 22,
-    "answered": 21,
-    "rate": 95.5,
-    "rateClass": "good",
-    "abandoned": 1,
-    "abandonRate": 4.5,
+    "date": "2026-12-19",
+    "day": 19,
+    "dow": 6,
+    "dowName": "土",
+    "calls": 0,
+    "answered": 0,
+    "rate": 0,
+    "rateClass": "",
+    "abandoned": 0,
+    "abandonRate": 0,
     "overflow": 0,
     "transferCount": 2
   },
@@ -234,7 +234,7 @@
         "abandoned": 0,
         "abandonRate": 0,
         "overflow": 0,
-        "transferCount": 0
+        "transferCount": 2
       },
       {
         "date": "2026-12-18",
@@ -1072,9 +1072,9 @@
   },
   "saturdayTransfer": {
     "current": {
-      "total": 0,
-      "dailyAvg": 0,
-      "rate": 0
+      "total": 2,
+      "dailyAvg": 2,
+      "rate": 100
     },
     "prev": {
       "total": 8,
