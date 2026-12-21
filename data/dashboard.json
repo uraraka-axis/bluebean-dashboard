@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-20T03:47:20.591Z",
+  "generated": "2026-12-21T04:06:57.118Z",
   "currentMonth": {
     "year": 2026,
     "month": 12,
@@ -13,10 +13,10 @@
     "label": "11月"
   },
   "yesterday": {
-    "date": "2026-12-19",
-    "day": 19,
-    "dow": 6,
-    "dowName": "土",
+    "date": "2026-12-20",
+    "day": 20,
+    "dow": 0,
+    "dowName": "日",
     "calls": 0,
     "answered": 0,
     "rate": 0,
@@ -24,7 +24,7 @@
     "abandoned": 0,
     "abandonRate": 0,
     "overflow": 0,
-    "transferCount": 2
+    "transferCount": 0
   },
   "bbSummary": {
     "current": {
